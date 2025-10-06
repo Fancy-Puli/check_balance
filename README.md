@@ -1,1 +1,1 @@
-Android application
+Check balance application
